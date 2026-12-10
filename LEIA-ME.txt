@@ -1,0 +1,25 @@
+# Plano Anual de Corrida — PWA
+
+## Publicar gratuitamente no GitHub Pages
+1. Entre em https://github.com e crie uma conta gratuita (se ainda não tiver).
+2. Crie um repositório novo chamado `corrida-52-semanas`.
+3. Marque o repositório como **Public**. Não coloque dados pessoais ou históricos de treino nele.
+4. Abra o repositório e escolha **Add file > Upload files**.
+5. Envie TODOS os itens desta pasta, mantendo a estrutura: `index.html`, `manifest.webmanifest`, `sw.js` e a pasta `icons` com os dois PNGs.
+6. Clique em **Commit changes**.
+7. Abra **Settings > Pages**.
+8. Em **Build and deployment**, escolha **Deploy from a branch**.
+9. Em Branch escolha `main` e pasta `/(root)`, depois clique **Save**.
+10. Aguarde a publicação e abra o endereço exibido na seção Pages.
+
+## Instalar no Android
+1. No POCO F7, abra o endereço publicado usando o Google Chrome.
+2. Toque no menu ⋮ do Chrome.
+3. Escolha **Instalar app** ou **Adicionar à tela inicial**.
+4. Confirme. O ícone Corrida 52S aparecerá na tela inicial.
+
+## Observações importantes
+- O GitHub Pages exige repositório público no plano gratuito. O código e o plano publicado ficam acessíveis publicamente; não publique dados pessoais.
+- Os registros do plano ficam no armazenamento local do navegador/aplicativo (localStorage), não sincronizam automaticamente entre aparelhos. Exporte backups regularmente.
+- O service worker guarda a estrutura principal em cache, mas esta versão ainda carrega Tailwind e Lucide por CDNs externas. Portanto, a experiência completa offline não é garantida; abra com internet pelo menos na primeira vez.
+- O PWA não é um APK e não é publicado na Play Store.
